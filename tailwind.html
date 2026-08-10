@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="bg-[url(./images/Bg.jpeg)] min-h-screen px-20 py-5">
+      <nav class="flex item-center justify-between">
+        <!-- logo -->
+        <img
+          class="w-40 cursor-pointer"
+          src="./images/logo-preview.png"
+          alt="logo"
+        />
+        <!-- links -->
+        <ul class="text-white flex gap-10">
+          <li><a href="">Home</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Features</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+        <!-- cart logo -->
+        <img
+          class="w-10 cursor-pointer"
+          src="./images/cart.png"
+          alt="cart image"
+        />
+      </nav>
+      <!-- landing section -->
+      <div class="lg:grid grid-cols-2 text-white my-20 item-center">
+        <!-- content -->
+        <div>
+          <h1 class="text-6xl font-bold leading-20 mb-10">Groceries <br />delivery in 15mins</h1>
+          <p class="mb-10">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ea aperiam
+            neque aspernatur dolorum vero numquam, facere minus placeat ipsum
+            magnam ratione? Tempore eum asperiores illum, quae sapiente nihil
+            eligendi possimus.
+          </p>
+          <!-- button group -->
+          <div>
+            <a class="bg-yellow-600 py-2 px-5 rounded-3xl mr-10 border border-yellow-500 hover:bg-transparent" href="">order now</a>
+            <a href="">download app &darr;</a>
+          </div>
+        </div>
+        <img src="./images/image-grocery.png" alt="grocery">
+      </div>
+      
+      <!-- cards -->
+      <div class="text-white text-5xl text-center my-20 font-semibold">
+        <!-- heading -->
+       <h1>Our products</h1>
+        <div class="lg:grid grid-cols-3 gap-10 my-20">
+          <!-- card1 -->
+          <div class="m-5 border rounded bg-white transition-transform duration-900 hover:translate-y-10">
+          <img src="https://png.pngtree.com/png-clipart/20250108/original/pngtree-photography-png-image_18955711.png" alt="">
+            <h3 class="text-black text-2xl font-bold">grocery</h3>
+          </div>
+          <!-- card2 -->
+          <div class="m-5 border rounded bg-white transition-transform duration-900 hover:translate-y-10">
+           <img src="https://png.pngtree.com/png-clipart/20250108/original/pngtree-photography-png-image_18955711.png" alt="">
+            <h3 class="text-black text-2xl font-bold">grocery</h3>
+          </div>
+          <!-- card2 -->
+          <div class="m-5 border rounded bg-white transition-transform duration-900 hover:translate-y-10">
+           <img src="https://png.pngtree.com/png-clipart/20250108/original/pngtree-photography-png-image_18955711.png" alt="">
+            <h3 class="text-black text-2xl font-bold">grocery</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- contact us -->
+   <div class="grid text-white my-20 grid-cols-4">
+    <div class="col-span-1">
+      <h2 class="text-2xl font-semibold">Contact us</h2>
+      <p class="my-3">Info@grocerystore.com</p>
+      <p>+91 9489448940</p>
+    </div>
+    <div class="col-span-2"></div>
+    <div class="col-span-1">
+      <h2 class="text-2xl font-semibold">SUBSCRIBE TO OUR MAIL</h2>
+      <div class="my-5">
+        <input class="border p-2 mr-2" type="text" placeholder="Email">
+        <button class="bg-yellow-500 p-2 rounded-2xl">Subscribe</button>
+      </div>
+    </div>
+
+   </div>
+      <!-- footer -->
+       <footer class="text-white text-center p-2">
+        &copy; grocerystore 2026 All rights reserved
+
+       </footer>
+    </div>
+  </body>
+</html>
